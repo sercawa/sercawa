@@ -18,21 +18,23 @@
 
 <table align="center">
 <tr>
-<td width="55%" valign="top">
+<td width="50%" valign="top">
 
 <h3>About Me</h3>
 
-```
-name       sercawa
-discord    sercawa
-languages  JavaScript, TypeScript, Python
-frontend   React, Next.js
-backend    Node.js, MongoDB
-motto      ship it.
+```js
+const sercawa = {
+  discord: "sercawa",
+  role:    "Full-stack developer",
+  stack:   ["JS", "TS", "Python"],
+  tools:   ["React", "Next.js", "Node.js"],
+  db:      "MongoDB",
+  motto:   "ship it.",
+};
 ```
 
 </td>
-<td width="45%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 
 <h3>Discord</h3>
 
