@@ -18,32 +18,22 @@
 
 <table align="center">
 <tr>
-<td width="55%" valign="top">
+<td width="50%" valign="top">
 
 <h3>About Me</h3>
 
 ```js
 class Sercawa {
   constructor() {
-    this.name      = "sercawa";
-    this.discord   = "sercawa";
-    this.discordId = "278671095719133185";
-    this.focus     = "web & open source";
+    this.name    = "sercawa";
+    this.discord = "278671095719133185";
   }
 
   get stack() {
     return {
-      languages: ["JavaScript", "TypeScript", "Python"],
+      languages: ["JS", "TS", "Python"],
       frontend:  ["React", "Next.js"],
       backend:   ["Node.js", "MongoDB"],
-      tools:     ["Git", "GitHub", "VS Code"],
-    };
-  }
-
-  get currently() {
-    return {
-      building: "side projects",
-      learning: "something new every day",
     };
   }
 
@@ -51,12 +41,10 @@ class Sercawa {
     return "ship it.";
   }
 }
-
-module.exports = Sercawa;
 ```
 
 </td>
-<td width="45%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 
 <h3>Discord</h3>
 
