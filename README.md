@@ -26,7 +26,6 @@
 class Sercawa {
   constructor() {
     this.name    = "sercawa";
-    this.discord = "278671095719133185";
     this.age     = 21;
   }
 
