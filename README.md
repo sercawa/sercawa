@@ -61,7 +61,7 @@ module.exports = Sercawa;
 <h3>Discord</h3>
 
 <a href="https://discord.com/users/278671095719133185">
-  <img width="100%" src="assets/discord-card.svg" alt="Discord durumu" />
+  <img width="100%" src="https://sercawa-discord-card.vercel.app/278671095719133185?badges=nitro_emerald,early_supporter,boost_12&pronouns=ankai" alt="Discord durumu" />
 </a>
 
 </td>
