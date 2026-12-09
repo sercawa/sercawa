@@ -1,10 +1,10 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:7A9CFF&height=260&section=header&text=sercawa&fontSize=80&fontColor=ffffff&fontAlignY=40&desc=developer%20%C2%B7%20web%20%C2%B7%20open%20source&descSize=18&descAlignY=62&animation=twinkling" alt="sercawa" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:7A9CFF&height=190&section=header&text=sercawa&fontSize=72&fontColor=ffffff&fontAlignY=42&desc=developer%20%C2%B7%20web%20%C2%B7%20open%20source&descSize=18&descAlignY=68&animation=twinkling" alt="sercawa" />
 </p>
 
 <p align="center">
   <a href="https://github.com/sercawa">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=7A9CFF&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+sercawa;Full-stack+developer;JS+%C2%B7+TS+%C2%B7+Python+%C2%B7+Next.js" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=7A9CFF&center=true&vCenter=true&width=520&height=40&lines=Hi%2C+I'm+sercawa;Full-stack+developer;JS+%C2%B7+TS+%C2%B7+Python+%C2%B7+Next.js" alt="Typing SVG" />
   </a>
 </p>
 
