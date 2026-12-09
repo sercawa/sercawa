@@ -18,23 +18,45 @@
 
 <table align="center">
 <tr>
-<td width="50%" valign="top">
+<td width="55%" valign="top">
 
 <h3>About Me</h3>
 
 ```js
-const sercawa = {
-  discord: "sercawa",
-  role:    "Full-stack developer",
-  stack:   ["JS", "TS", "Python"],
-  tools:   ["React", "Next.js", "Node.js"],
-  db:      "MongoDB",
-  motto:   "ship it.",
-};
+class Sercawa {
+  constructor() {
+    this.name      = "sercawa";
+    this.discord   = "sercawa";
+    this.discordId = "278671095719133185";
+    this.focus     = "web & open source";
+  }
+
+  get stack() {
+    return {
+      languages: ["JavaScript", "TypeScript", "Python"],
+      frontend:  ["React", "Next.js"],
+      backend:   ["Node.js", "MongoDB"],
+      tools:     ["Git", "GitHub", "VS Code"],
+    };
+  }
+
+  get currently() {
+    return {
+      building: "side projects",
+      learning: "something new every day",
+    };
+  }
+
+  get motto() {
+    return "ship it.";
+  }
+}
+
+module.exports = Sercawa;
 ```
 
 </td>
-<td width="50%" valign="top" align="center">
+<td width="45%" valign="top" align="center">
 
 <h3>Discord</h3>
 
