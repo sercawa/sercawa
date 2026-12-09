@@ -62,11 +62,19 @@ module.exports = Sercawa;
 
 <a href="https://discord.com/users/278671095719133185">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://luhuxyard.vercel.app/278671095719133185?theme=amoled&accent=ffffff&accent2=71717a&hideJoin=1&badges=nitro,boost,quest,orbs,legacyusername" />
-    <source media="(prefers-color-scheme: light)" srcset="https://luhuxyard.vercel.app/278671095719133185?theme=light&accent=000000&accent2=71717a&hideJoin=1&badges=nitro,boost,quest,orbs,legacyusername" />
-    <img width="100%" src="https://luhuxyard.vercel.app/278671095719133185?theme=amoled&accent=ffffff&accent2=71717a&hideJoin=1&badges=nitro,boost,quest,orbs,legacyusername" alt="Discord durumu" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://luhuxyard.vercel.app/278671095719133185?theme=amoled&accent=ffffff&accent2=71717a&hideJoin=1&hideBadges=1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://luhuxyard.vercel.app/278671095719133185?theme=light&accent=000000&accent2=71717a&hideJoin=1&hideBadges=1" />
+    <img width="100%" src="https://luhuxyard.vercel.app/278671095719133185?theme=amoled&accent=ffffff&accent2=71717a&hideJoin=1&hideBadges=1" alt="Discord durumu" />
   </picture>
 </a>
+
+<br />
+
+<img height="30" src="https://cdn.discordapp.com/badge-icons/11e2d339068b55d3a506cff34d3780f3.png" alt="Nitro Zümrüt" title="Nitro Zümrüt" />
+&nbsp;
+<img height="30" src="https://cdn.discordapp.com/badge-icons/7060786766c9c840eb3019e725d2b358.png" alt="Erken Dönem Destekçisi" title="Erken Dönem Destekçisi" />
+&nbsp;
+<img height="30" src="https://cdn.discordapp.com/badge-icons/991c9f39ee33d7537d9f408c3e53141e.png" alt="Sunucu Takviyesi" title="Sunucu Takviyesi" />
 
 </td>
 </tr>
